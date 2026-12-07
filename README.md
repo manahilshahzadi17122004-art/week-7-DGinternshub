@@ -63,5 +63,5 @@ Burp Suite Community, FoxyProxy, ffuf / gobuster, SecLists, Docker (Juice Shop),
 - A finding is only useful if it has repeatable steps, evidence, impact and a fix.
 
 ## 8. Links
-- LinkedIn concept post: _add link_
-- LinkedIn weekly post: _add link_
+- LinkedIn concept post: https://lnkd.in/p/dsNd2C3s
+- LinkedIn weekly post: https://lnkd.in/p/d_qT3eA8
